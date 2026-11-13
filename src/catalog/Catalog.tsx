@@ -35,6 +35,12 @@ import { UserAvatar } from '@/components/user/UserAvatar'
 import { ratingToCssColor } from '@/lib/ratingColor'
 import type { PlaceStatus } from '@/lib/placeStatus'
 import { version } from '../../package.json'
+import {
+  LOGIN_PASSWORD_ERROR,
+  LoginFormSpecimen,
+  SIGNUP_ERRORS,
+  SignupFormSpecimen,
+} from './forms/AuthForms'
 import { SPECIMEN_GRID } from './layout'
 
 /** Tokens, then the five atomic design levels, smallest to largest. */
@@ -286,17 +292,46 @@ function OrganismsPage() {
   return (
     <>
       <Chrome />
-      <Section id="forms" title="Forms">
-        <p className="text-sm text-neutral-600">
-          Signup, login, review, and the other full forms land here.
-        </p>
-      </Section>
+      <Forms />
       <Section id="nav" title="Nav">
         <p className="text-sm text-neutral-600">
           The whole nav drawer lands here, not the individual buttons.
         </p>
       </Section>
     </>
+  )
+}
+
+function Forms() {
+  const signup = 'components/auth/SignupForm.tsx'
+  const login = 'components/auth/TempPasswordLoginForm.tsx'
+  return (
+    <Section
+      id="forms"
+      title="Forms"
+      note="Static reproductions: each shows one state as it renders. Signup and login share a header, labels and error text, but differ in buttons and disabled styles."
+    >
+      <div className={SPECIMEN_GRID}>
+        <Specimen name="Signup · empty" source={signup}>
+          <SignupFormSpecimen />
+        </Specimen>
+        <Specimen name="Signup · field errors" source={signup}>
+          <SignupFormSpecimen errors={SIGNUP_ERRORS} />
+        </Specimen>
+        <Specimen name="Login · choose a method" source={login}>
+          <LoginFormSpecimen step="choose" />
+        </Specimen>
+        <Specimen name="Login · password" source={login}>
+          <LoginFormSpecimen step="password" />
+        </Specimen>
+        <Specimen name="Login · passcode" source={login}>
+          <LoginFormSpecimen step="passcode" />
+        </Specimen>
+        <Specimen name="Login · password error" source={login}>
+          <LoginFormSpecimen step="password" passwordError={LOGIN_PASSWORD_ERROR} />
+        </Specimen>
+      </div>
+    </Section>
   )
 }
 
