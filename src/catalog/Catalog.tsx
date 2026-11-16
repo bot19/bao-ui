@@ -41,6 +41,14 @@ import {
   SIGNUP_ERRORS,
   SignupFormSpecimen,
 } from './forms/AuthForms'
+import {
+  MANUAL_PLACE_NAME_ERROR,
+  ManualPlaceFormSpecimen,
+  REVIEW_ERRORS,
+  ReviewFormSpecimen,
+  SAVE_ERRORS,
+  SavePlaceFormSpecimen,
+} from './forms/ReviewForms'
 import { SPECIMEN_GRID } from './layout'
 
 /** Tokens, then the five atomic design levels, smallest to largest. */
@@ -305,11 +313,14 @@ function OrganismsPage() {
 function Forms() {
   const signup = 'components/auth/SignupForm.tsx'
   const login = 'components/auth/TempPasswordLoginForm.tsx'
+  const review = 'components/review/ReviewForm.tsx'
+  const save = 'components/review/SavePlaceForm.tsx'
+  const manual = 'components/review/ManualPlaceForm.tsx'
   return (
     <Section
       id="forms"
       title="Forms"
-      note="Static reproductions: each shows one state as it renders. Signup and login share a header, labels and error text, but differ in buttons and disabled styles."
+      note="Static reproductions: each shows one state as it renders. Signup and login share a header, labels and error text, but differ in buttons and disabled styles. Review and save share their fields, comments box and buttons; the manual place form is a tinted card with its own smaller heading."
     >
       <div className={SPECIMEN_GRID}>
         <Specimen name="Signup · empty" source={signup}>
@@ -329,6 +340,36 @@ function Forms() {
         </Specimen>
         <Specimen name="Login · password error" source={login}>
           <LoginFormSpecimen step="password" passwordError={LOGIN_PASSWORD_ERROR} />
+        </Specimen>
+        <Specimen name="Review · new" source={review}>
+          <ReviewFormSpecimen />
+        </Specimen>
+        <Specimen name="Review · edit" source={review}>
+          <ReviewFormSpecimen mode="edit" />
+        </Specimen>
+        <Specimen name="Review · field errors" source={review}>
+          <ReviewFormSpecimen errors={REVIEW_ERRORS} />
+        </Specimen>
+        <Specimen name="Review · couldn’t save" source={review}>
+          <ReviewFormSpecimen mode="edit" failed />
+        </Specimen>
+        <Specimen name="Save · new" source={save}>
+          <SavePlaceFormSpecimen />
+        </Specimen>
+        <Specimen name="Save · edit" source={save}>
+          <SavePlaceFormSpecimen mode="edit" />
+        </Specimen>
+        <Specimen name="Save · field errors" source={save}>
+          <SavePlaceFormSpecimen errors={SAVE_ERRORS} />
+        </Specimen>
+        <Specimen name="Save · couldn’t save" source={save}>
+          <SavePlaceFormSpecimen mode="edit" failed />
+        </Specimen>
+        <Specimen name="Manual place · empty" source={manual}>
+          <ManualPlaceFormSpecimen />
+        </Specimen>
+        <Specimen name="Manual place · name error" source={manual}>
+          <ManualPlaceFormSpecimen nameError={MANUAL_PLACE_NAME_ERROR} />
         </Specimen>
       </div>
     </Section>
