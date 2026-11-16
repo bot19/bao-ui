@@ -43,18 +43,34 @@ That diff is the whole of what you will be judged on, so:
   compares the criteria against what the operator approved and rejects an edit
   that weakened one.
 
+## Keep your row in STORIES.md
+
+`STORIES.md` at the repo root lists every story, oldest first. Every story
+keeps it current, whatever else it is about:
+
+- **When the build starts,** mark your story's row 🚧 (add the row if it is
+  missing).
+- **In your final commit,** before presenting the close, mark it ✅ with that
+  commit's date (today, `YYYY-MM-DD`).
+- **In the same edit,** add a row for every story `satelle story list` shows
+  that the table lacks (blank status for plan, 🚧 for signoff or in_progress),
+  and mark any that were cancelled ❌.
+
+The scope review counts these row edits as part of every story.
+
 ## Closing
 
 Before presenting `in_progress -> ready`:
 
 1. **Commit.** The tree must be clean on the story's branch — `done` means
    committed, and an uncommitted change is invisible to every judge.
-2. **Run the checks yourself** (`npm run build`). The gate runs them again;
-   finding a type error there wastes a round.
+2. **Run the checks yourself** (`npm run build`, `npm test`). The gate runs
+   them again; finding a type error there wastes a round.
 3. **Re-read the body and each criterion** and satisfy yourself that the
    behaviour actually holds. The done judge rejects a story whose criteria all
-   pass while the stated behaviour does not. bao-ui has no test suite, so your
-   evidence is the diff and the code around it — know what you would point at.
+   pass while the stated behaviour does not. The vitest suite is small, so most
+   of your evidence is the diff and the code around it — know what you would
+   point at.
 
 Then present the transition. Three deterministic checks run first, then three
 judges together, so one round returns every finding. Address all of them

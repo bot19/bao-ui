@@ -39,6 +39,11 @@ judged on its own terms.
 - A change smaller than the criteria suggested. Incompleteness is the done
   review's finding, not yours.
 - Test or type changes that exist only to prove a criterion.
+- Row edits to `STORIES.md`: the story marking its own row 🚧 or ✅, and adding
+  or updating rows for other stories' status. The coder skill asks every story
+  to keep that table current, so those edits belong to every story's diff.
+  Changes to the file beyond its rows (the key, the intro) still need a
+  criterion.
 - An empty diff when the story's criteria are satisfied by configuration or
   content already present — say so and accept.
 

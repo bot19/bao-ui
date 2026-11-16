@@ -49,6 +49,8 @@ SIGNOFF  (yours: nothing moves until you run a command)
 - **ready** means built, committed on the branch, with the checks and reviewers satisfied. It is not shipped.
 - **done** means on `origin/main`. Merging is your call, whenever you choose.
 
+[STORIES.md](STORIES.md) lists every story, oldest first, with its status, date, version and a one-line summary. Each story updates its own row as it goes.
+
 ### Your commands
 
 Run these in your own terminal. The agent cannot run `approve`, `rework` or `cancel`; it names the one you need and stops.
