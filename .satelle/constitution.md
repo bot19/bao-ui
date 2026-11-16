@@ -83,6 +83,9 @@ the way in, `bao-version-commits-check` on the way out.
 
 - The catalog is for resolving consistency. It is not a published API yet, so a
   breaking change to a component is acceptable; an undocumented one is not.
+- A catalog section holds two to four specimens. A story that would take a
+  section past four splits it, by component or by state, rather than grow it;
+  a lone specimen joins a related section rather than stand alone.
 - Match the Tailwind conventions already in the file you are editing. Do not
   introduce a styling abstraction — CSS modules, styled-components, a `cn()`
   wrapper — without a story that says to.

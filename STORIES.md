@@ -28,12 +28,13 @@ Every story in bao-ui, oldest first. Each story keeps its own row as it moves th
 | ✅ | 2026-11-13 | none | `sto_bd8111ea` | README explains how work moves through the lane |
 | ✅ | 2026-11-13 | 1.0.6 | `sto_68dd847b` | Auth forms (signup, login) in Organisms, Forms |
 | ✅ | 2026-11-16 | 1.0.7 | `sto_6e0da50e` | Review, save-place and manual place forms in Organisms, Forms |
-| | | 1.0.8 | `sto_2560fede` | Account forms (email and password update) in Organisms, Forms |
-| | | 1.0.9 | `sto_926e151c` | Every review and save row variant side by side in Molecules |
-| | | 1.0.10 | `sto_9beac171` | Place panel views as templates |
-| | | 1.0.11 | `sto_1e18dc5b` | Profile panel views as templates |
-| | | 1.0.12 | `sto_caa0c95a` | Map pins and markers |
-| | | 1.0.13 | `sto_5960431d` | Nav drawer, floating panel, search panel and error screen |
-| | | 1.0.14 | `sto_9f38b767` | Add-review flow's place-picking steps |
+| | | 1.0.9 | `sto_2560fede` | Account forms (email and password update) in Organisms, Forms |
+| | | 1.0.10 | `sto_926e151c` | Every review and save row variant side by side in Molecules |
+| | | 1.0.11 | `sto_9beac171` | Place panel views as templates |
+| | | 1.0.12 | `sto_1e18dc5b` | Profile panel views as templates |
+| | | 1.0.13 | `sto_caa0c95a` | Map pins and markers |
+| | | 1.0.14 | `sto_5960431d` | Nav drawer, floating panel, search panel and error screen |
+| | | 1.0.15 | `sto_9f38b767` | Add-review flow's place-picking steps |
 | | | none yet | `sto_e738603b` | UI guide for agents, shipped with the package |
 | ✅ | 2026-11-16 | none | `sto_afa756fd` | This file, and the rule that each story keeps its own row |
+| ✅ | 2026-11-16 | 1.0.8 | `sto_bdaefc71` | Organisms forms split into one section per form; a catalog section holds two to four specimens |
