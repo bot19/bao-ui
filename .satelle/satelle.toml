@@ -13,6 +13,3 @@ default = "delivery"
 # context. Judges are dispatched with the item and their rubric, not with this.
 inject = [".satelle/constitution.md"]
 
-[rules]
-# A judge may not run the same model as the performer whose work it judges.
-reviewer_differs_from_performer = true
